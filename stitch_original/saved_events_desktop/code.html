@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Events — PakUni Events</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E11D48',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E21E49',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#F7F9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#CC003C',
+        'dark-on-secondary-container': '#FFDCDC',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <a href="#home" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">school</span>
+          </div>
+          <span class="font-headline text-title-lg">PakUni Events</span>
+        </a>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="#home" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5">Home</a>
+          <a href="#events" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5">Events</a>
+          <a href="#calendar" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5">Calendar</a>
+          <a href="#saved" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5">Saved</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5">Contact</a>
+        </nav>
+        <a href="#profile" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">My Profile</a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8 flex flex-col gap-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="font-headline text-headline-lg">Saved Events</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Events you bookmarked for upcoming Pakistani campus fests.</p>
+        </div>
+        <span class="px-3 py-1 rounded-sm bg-light-surface-variant text-light-primary font-label text-label-md tabular-nums">2 Saved</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 shadow-sm flex gap-4 items-center">
+          <img src="images/image_1.png" alt="FAST Softec" class="w-32 h-24 object-cover rounded shrink-0">
+          <div class="flex-1 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-primary">14 Mar 2026 · 9:00 AM PKT</span>
+            <h2 class="font-title text-title-md">FAST Softec &#39;26</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">FAST-NUCES Lahore · PKR 1,200</p>
+            <div class="pt-2 flex items-center gap-3">
+              <a href="#buy" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Buy Pass</a>
+              <button type="button" class="font-label text-label-sm text-light-secondary">Remove</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 shadow-sm flex gap-4 items-center">
+          <img src="images/image_2.png" alt="NUST NIMUN" class="w-32 h-24 object-cover rounded shrink-0">
+          <div class="flex-1 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-primary">28 Mar 2026 · 10:00 AM PKT</span>
+            <h2 class="font-title text-title-md">NUST NIMUN &#39;26</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">NUST Islamabad · Free Entry</p>
+            <div class="pt-2 flex items-center gap-3">
+              <a href="#buy" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Register</a>
+              <button type="button" class="font-label text-label-sm text-light-secondary">Remove</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-6 px-6 text-center font-body text-body-sm">
+      PakUni Events · Saved directly in MySQL `saved_events`
+    </footer>
+  </div>
+
+
+</body></html>

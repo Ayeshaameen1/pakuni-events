@@ -1,0 +1,226 @@
+# category | title | description   (8 per category; all fictional demo content)
+= Artificial Intelligence | artificial-intelligence | smart_toy
+Prompt to Product AI Sprint|Teams turn a plain-language idea into a working AI assistant prototype in one day, with mentors on prompt design and evaluation.
+Urdu Language AI Forum|Talks and demos on speech, translation and chat systems for Urdu and regional languages.
+AI in Healthcare Case Day|Student teams analyse fictional hospital scenarios and propose responsible AI solutions.
+Vision Systems Demo Night|Live showcases of object detection, document scanning and crop inspection projects.
+Responsible AI Roundtable|An open discussion on bias, privacy and academic honesty when using generative tools.
+Agents and Automation Bootcamp|Build small software agents that call tools, check their own work and handle failures.
+AI for Climate Challenge|Use open environmental data to sketch tools for heatwaves, floods and air quality.
+Game AI Playground|Program opponents that plan, react and learn, then pit them against each other.
+= Machine Learning | machine-learning | model_training
+Model Deployment Clinic|Take a trained model from notebook to a small API with a container and basic monitoring.
+Feature Engineering Lab|Hands-on practice turning messy tabular records into features that improve accuracy.
+Kaggle Style Prediction Cup|A timed leaderboard competition on a practice dataset, with a fairness review for finalists.
+Deep Learning from Scratch|Write a tiny neural network in NumPy to understand gradients before using frameworks.
+MLOps Pipeline Weekend|Version data, automate training and track experiments in a guided two-day build.
+Explainable Models Workshop|Use SHAP and partial dependence plots to explain predictions to non-technical people.
+Sports Analytics ML Challenge|Forecast match outcomes from historical statistics and defend your evaluation method.
+Small Data Big Results|Transfer learning and augmentation techniques for projects with only a few hundred samples.
+= Web Development | web-development | web
+Full Stack Weekend Build|Create a React and Express app with a MySQL database, from schema to deployment.
+Accessible Web Design Jam|Redesign busy pages so they work with keyboards, screen readers and small phones.
+API Crafting Masterclass|Design clean REST endpoints with validation, pagination and helpful errors.
+CSS Layout Arena|Recreate target designs under time pressure using grid and flexbox.
+Freelance Portfolio Studio|Build and publish a personal site that presents your projects clearly to clients.
+Progressive Web Apps Day|Add offline support and installability to a campus utility app.
+E-Commerce Builder Challenge|Teams build a small store with cart, stock handling and order history.
+Web Performance Surgery|Measure slow pages and fix images, bundles and queries until scores improve.
+= Software Engineering | software-engineering | deployed_code
+Clean Code Dojo|Refactor tangled functions in pairs and discuss naming, tests and structure.
+Git Collaboration Lab|Practise branches, pull requests, reviews and conflict resolution on a shared repository.
+System Design Whiteboard Night|Sketch how ride booking, chat and ticketing systems could scale.
+Test Driven Development Sprint|Write failing tests first and grow a library management module feature by feature.
+Agile Simulation Day|Run short sprints with changing requirements to learn planning and retrospectives.
+Open Source First Steps|Find beginner issues, read unfamiliar code and prepare a respectful first contribution.
+Final Year Project Showcase Prep|Sharpen architecture diagrams, demos and documentation before evaluation.
+DevOps on a Laptop|Containers, pipelines and simple rollbacks explained through a working sample service.
+= Cybersecurity | cybersecurity | security
+Capture the Flag Qualifier|Solve legal practice puzzles in web, crypto and forensics on an isolated lab network.
+Phishing Awareness Drive|Learn to spot fake messages and protect student accounts with stronger sign-in habits.
+Secure Coding Workshop|Find and fix injection and access control mistakes in a deliberately weak demo app.
+Network Defence Lab|Read traffic captures and set firewall rules to protect a simulated campus network.
+Digital Forensics Mystery|Follow clues in prepared disk images to reconstruct a fictional incident.
+Privacy by Design Seminar|How to collect less data and protect what you must keep.
+Blue Team Tabletop Exercise|Practise roles and communication during a simulated ransomware incident.
+Cyber Careers Panel|A guided conversation about SOC, audit and security engineering paths.
+= Data Science | data-science | query_stats
+Data Storytelling Studio|Turn survey results into honest charts and a five minute narrative.
+SQL Query Olympiad|Race through joins, window functions and query tuning problems.
+Open Data Pakistan Dive|Explore public datasets on transport, education and weather and share findings.
+Dashboard Design Lab|Choose the right measures and layouts for a dashboard people can act on.
+Statistics Without Fear|Sampling, confidence intervals and common mistakes explained with campus examples.
+Data Cleaning Marathon|Fix duplicates, gaps and inconsistent formats in intentionally messy files.
+Geospatial Mapping Workshop|Map service coverage and travel times with beginner friendly tools.
+Analytics for Social Good|Volunteer style teams help a fictional charity understand its donation records.
+= Hackathons | hackathons | terminal
+Campus Problems 24h Hackathon|Build fixes for queues, timetables and lost items in a day-long sprint.
+FinTech Sandbox Hack|Prototype budgeting and payment ideas using fake money and mock APIs.
+EdTech Innovation Hack|Create study tools that work on low-end phones and patchy internet.
+Smart Agriculture Hack|Design sensor dashboards and advisory tools for small farms.
+Accessibility Hack Day|Build assistive features with feedback-driven testing and clear documentation.
+Disaster Response Hack|Plan coordination tools for relief volunteers during floods.
+First Timers Hackathon|A friendly, mentored hack for students who have never shipped a project.
+Green City Hack Night|Overnight build on waste, water and energy ideas for urban neighbourhoods.
+= Coding Competitions | coding-competitions | code
+Speed Programming Round|Short algorithmic problems with a live scoreboard and language choice.
+Team Algorithm Contest|Three member teams share one computer in an ICPC style practice contest.
+Debugging Derby|Find the planted bugs faster than everyone else.
+Code Golf Evening|Solve puzzles with the fewest characters and explain the tricks afterwards.
+Freshers Logic League|Beginner problems on loops, arrays and careful reading.
+Data Structures Showdown|Pick the right structure to beat tight time limits.
+Blind Coding Challenge|Write correct code with your screen turned off, then run it once.
+Relay Programming Race|Teammates swap every ten minutes while one problem set stays on the clock.
+= Robotics | robotics | precision_manufacturing
+Line Follower Grand Prix|Autonomous robots race a winding track with sharp turns and gaps.
+Arduino Starter Workshop|Wire sensors and motors and program your first moving robot.
+Robo Soccer Friendly|Remote controlled bots play short matches in a small arena.
+Maze Solver Challenge|Robots explore an unknown maze and then run the shortest route.
+Drone Safety and Basics|Flight principles, regulations awareness and simulator practice.
+ROS Navigation Lab|Simulate mapping and path planning for a mobile robot.
+Assistive Robotics Showcase|Student prototypes that aim to help with daily tasks.
+Sumo Bot Knockout|Lightweight robots try to push each other out of the ring.
+= Business & Entrepreneurship | business-entrepreneurship | storefront
+Student Startup Pitch Day|Present a problem, a customer and a simple revenue idea to a practice jury.
+Lean Canvas Workshop|Test assumptions before spending time building the wrong product.
+Campus Trade Bazaar|Student sellers run stalls and track costs, pricing and profit.
+Digital Marketing Lab|Plan a small campaign and measure it with honest metrics.
+Case Study Championship|Teams analyse a fictional company and recommend a turnaround plan.
+Social Enterprise Forum|Explore ventures that balance community impact with sustainability.
+Negotiation Practice Arena|Role play supplier and partnership deals with peer feedback.
+Founder Finance Basics|Cash flow, unit economics and record keeping for new ventures.
+= Career Fairs | career-fairs | work
+Tech Graduate Career Expo|Practice booths for software, data and support roles with CV feedback.
+Multi-Discipline Job Fair|A mock fair covering engineering, business, design and social sciences.
+Remote Work Readiness Fair|Sessions on portfolios, time zones and communication for remote roles.
+CV and LinkedIn Clinic|One to one reviews that make achievements specific and easy to scan.
+Mock Interview Marathon|Timed technical and behavioural practice with written feedback.
+Women in Careers Network Day|Mentoring circles and practical sessions on returning, negotiating and leading.
+Public Sector Pathways|Understand competitive exams and government internship routes.
+Alumni Connect Afternoon|Informal tables where graduates share how they found first jobs.
+= Internship Sessions | internship-sessions | badge
+Finding Your First Internship|Where to search, how to shortlist and what to send.
+AI and ML Internship Prep|Project selection, fundamentals revision and portfolio advice for ML applicants.
+Summer Placement Briefing|A timeline for applications, tests and interviews before summer.
+Frontend Intern Toolkit|The skills and small projects that show readiness for web internships.
+Finance Internship Orientation|Spreadsheet skills, workplace etiquette and reporting basics.
+Engineering Site Training Guide|Safety, logbooks and getting value from industrial training.
+Research Assistant Openings Talk|How to approach faculty and prepare a short statement of interest.
+Workplace First Week Survival|Asking questions, taking notes and managing tasks as a new intern.
+= Workshops | workshops | construction
+Public Speaking Practice Room|Short talks, supportive feedback and techniques for calmer delivery.
+LaTeX for Reports|Format equations, references and figures for your thesis.
+Excel Power Skills|Lookups, pivot tables and clean reporting habits.
+Video Editing Basics|Cut, caption and export a one minute campus story.
+Time Management Reset|Plan a realistic week around classes, projects and rest.
+Figma Prototyping Session|Turn rough sketches into clickable screens and test them with peers.
+Academic Writing Lab|Build clear arguments, cite correctly and revise effectively.
+First Aid Fundamentals|Demonstration-led basics of emergency response with a volunteer trainer.
+= Seminars | seminars | podium
+Future of Work Seminar|How automation may change entry level roles and which skills travel well.
+Water Security Talk|Challenges and policy options for cities and farms.
+Financial Literacy Hour|Budgeting, saving and avoiding common scams as a student.
+Science Communication Evening|Explaining research to the public without losing accuracy.
+Higher Studies Abroad Guide|Scholarship types, statements and timelines for graduate study.
+Intellectual Property Primer|Copyright, patents and licences for student creators.
+Energy Transition Dialogue|Solar, storage and grid questions discussed for non-specialists.
+Ethics in Engineering|Fictional case studies on safety, honesty and professional duty.
+= Conferences | conferences | groups
+Student Computing Conference|Paper talks, posters and a keynote slot for undergraduate work.
+Youth Climate Summit|Panels and working groups that draft campus action plans.
+Management Leaders Conclave|Sessions on teamwork, strategy and ethical leadership.
+Electrical Innovations Symposium|Presentations on power electronics, embedded systems and communications.
+Social Sciences Colloquium|Student research on cities, media and education.
+Health Informatics Meet|Records, telehealth and data protection in clinical settings.
+Architecture and Urban Forum|Walkable streets, heat resilient buildings and heritage reuse.
+Education Reform Convention|Teachers and students discuss assessment and digital learning.
+= Research Events | research-events | science
+Undergraduate Poster Session|Present early findings and get constructive questions.
+Thesis in Three Minutes|Explain your research with one slide and a strict timer.
+Literature Review Bootcamp|Search, screen and synthesise papers without getting lost.
+Research Methods Clinic|Choose between surveys, experiments and case studies.
+Reproducibility Challenge|Re-run a small published style analysis and document every step.
+Grant Writing Starter|Frame aims, budgets and impact for a small mock proposal.
+Journal Club Open Night|Read one accessible paper together and critique it.
+Lab Open House|Guided tours and short demonstrations from student research groups.
+= Sports | sports | sports_score
+Inter-Department Badminton Open|Singles and doubles with group stages.
+Campus Fun Run|A relaxed five kilometre run with a walking option.
+Table Tennis Ladder|Climb the rankings across a week of short matches.
+Volleyball Weekend|Mixed skill teams play a round robin followed by finals.
+Chess Rapid Tournament|Swiss rounds with fifteen minute games.
+Athletics Track Day|Sprints, relays and long jump for all departments.
+Basketball Three on Three|Half court knockout with quick games.
+Tug of War Carnival|Department teams compete in a noisy friendly knockout.
+= Cricket | cricket | sports_cricket
+Inter-University T20 Friendly|Twenty over demo fixtures between visiting student sides.
+Tape Ball Night League|Six a side tape ball matches under lights.
+Women's Cricket Skills Camp|Batting, bowling and fielding drills with practice games.
+Freshers Cricket Trials|Open nets for new students who want to join a squad.
+Super Over Challenge|Pairs face one deciding over in a quick knockout.
+Cricket Analytics Meetup|Strike rates, matchups and simple models for match strategy.
+Umpiring and Scoring Clinic|Learn signals, laws and accurate scorekeeping.
+Faculty versus Students Match|A light hearted annual style fixture with prizes for sportsmanship.
+= Football | football | sports_soccer
+Five a Side Futsal Cup|Fast group matches on a small pitch.
+Departmental Football League|A week of full squad fixtures with a points table.
+Goalkeeper Training Morning|Handling, positioning and distribution drills.
+Women's Futsal Festival|Beginner friendly matches and skills stations.
+Penalty Shootout Carnival|Quick knockout from the spot, open to all.
+Tactics Board Workshop|Formations and pressing explained with match scenarios.
+Freestyle Skills Jam|Juggling and tricks with friendly judging.
+Referee Basics Session|Fouls, advantage and match management for volunteers.
+= Esports | esports | sports_esports
+Tactical Shooter Campus Qualifier|Five player teams compete in a bracket with fair play rules.
+Mobile Battle Royale Series|Squad matches with placement points across several rounds.
+Virtual Football Knockout|One on one console football.
+Strategy Game Masters|Build, scout and outplay in timed matches.
+Fighting Game Friday|Double elimination sets with a casual setup on the side.
+Racing Sim Time Trial|Fastest clean lap wins.
+Shoutcasting Workshop|Practise live commentary and stream production.
+Indie Game Play Night|Try student made games and give useful feedback.
+= Cultural Festivals | cultural-festivals | celebration
+Spring Colours Mela|Food stalls, folk music and craft corners across the lawn.
+Sufi Music Evening|Student performers present qawwali and poetry inspired pieces.
+Provincial Heritage Day|Dress, food and stories from every region of Pakistan.
+Mushaira Under the Stars|Original Urdu and regional language poetry.
+Campus Theatre Week|Short plays written and staged by student societies.
+Food Street Festival|Home style stalls with hygiene guidelines and tasting cards.
+Independence Spirit Gala|Songs, displays and community pledges.
+Winter Bonfire Night|Music, chai and open mic on a cool evening.
+= Photography | photography | photo_camera
+Old City Photo Walk|A guided walk on light, framing and asking before you shoot.
+Portrait Lighting Studio|Use one light and a reflector to shape faces.
+Campus Life Photo Contest|Submit candid, consented moments from student life.
+Mobile Photography Basics|Better pictures with the phone you already have.
+Night Sky Shooting Session|Long exposures, tripods and patience.
+Street Story Exhibition|A curated wall of student photo essays.
+Photo Editing Lab|Colour, contrast and honest retouching.
+Wildlife and Nature Frames|Approach subjects quietly and compose outdoors.
+= Art & Design | art-design | palette
+Truck Art Painting Jam|Paint panels inspired by Pakistan's vibrant decorative tradition.
+Calligraphy Circle|Practise pen angles and letter proportions.
+Poster Design Sprint|Design a clear event poster from a short brief.
+Sketching the Campus|Outdoor drawing with perspective tips.
+Pottery Taster Session|Shape small pieces by hand with a studio guide.
+Brand Identity Workshop|Logo, colour and type choices for a fictional cafe.
+Comics and Zines Fair|Make, swap and display small self published work.
+Sustainable Craft Studio|Turn discarded materials into useful objects.
+= Debates | debates | forum
+Bilingual Parliamentary Debate|Rounds in English and Urdu with constructive adjudication.
+Model United Nations Practice|Delegates draft resolutions on a fictional agenda.
+Policy Crossfire|Pairs argue both sides of a campus policy question.
+Declamation Contest|Prepared speeches judged on clarity and delivery.
+Novice Debate Camp|Structure, rebuttal and confidence for first time speakers.
+Moot Court Simulation|Argue a fictional case before a student bench.
+Impromptu Speaking Cup|One minute to think, two minutes to speak.
+Youth Town Hall|Moderated questions on transport, jobs and campus life.
+= Science Exhibitions | science-exhibitions | experiment
+Project Expo of Tomorrow|Working models and prototypes from every science department.
+Physics Magic Show|Demonstrations of motion, light and electricity.
+Biotech Discovery Stalls|Safe displays on microscopy, plants and fermentation.
+Chemistry in Daily Life|Supervised demonstrations about materials, food and water.
+Astronomy Open Evening|Telescope viewing and short sky talks.
+Math Puzzle Gallery|Hands-on puzzles that reveal patterns and proofs.
+Renewable Energy Models|Miniature solar, wind and micro hydro builds.
+Junior Scientists Outreach|University students host experiments for visiting school groups.

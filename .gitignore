@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.DS_Store

@@ -1,0 +1,190 @@
+# name | city | U=public, R=private
+# Names cross-checked against Wikipedia's provincial university lists and HEC's campus page (Dec 2026).
+# Please confirm current recognition on hec.gov.pk before relying on any entry.
+University of Management and Technology (UMT)|Lahore|R
+FAST-NUCES, Lahore Campus|Lahore|R
+Lahore University of Management Sciences (LUMS)|Lahore|R
+National University of Sciences and Technology (NUST)|Islamabad|U
+COMSATS University Islamabad|Islamabad|U
+University of Engineering and Technology (UET), Lahore|Lahore|U
+University of the Punjab|Lahore|U
+University of Karachi|Karachi|U
+Government College University (GCU), Lahore|Lahore|U
+University of Lahore|Lahore|R
+FAST-NUCES, Islamabad Campus|Islamabad|R
+FAST-NUCES, Karachi Campus|Karachi|R
+FAST-NUCES, Peshawar Campus|Peshawar|R
+FAST-NUCES, Chiniot-Faisalabad Campus|Chiniot|R
+COMSATS University Islamabad, Lahore Campus|Lahore|U
+COMSATS University Islamabad, Abbottabad Campus|Abbottabad|U
+COMSATS University Islamabad, Wah Campus|Wah|U
+COMSATS University Islamabad, Attock Campus|Attock|U
+COMSATS University Islamabad, Sahiwal Campus|Sahiwal|U
+COMSATS University Islamabad, Vehari Campus|Vehari|U
+Bahria University, Islamabad Campus|Islamabad|U
+Bahria University, Karachi Campus|Karachi|U
+Bahria University, Lahore Campus|Lahore|U
+Air University|Islamabad|U
+Air University, Multan Campus|Multan|U
+Pakistan Institute of Engineering and Applied Sciences (PIEAS)|Islamabad|U
+Quaid-i-Azam University|Islamabad|U
+International Islamic University, Islamabad|Islamabad|U
+Allama Iqbal Open University|Islamabad|U
+National Defence University|Islamabad|U
+National University of Modern Languages (NUML)|Islamabad|U
+Institute of Space Technology|Islamabad|U
+Federal Urdu University of Arts, Science and Technology|Islamabad|U
+Virtual University of Pakistan|Lahore|U
+Riphah International University|Islamabad|R
+Capital University of Science and Technology|Islamabad|R
+Foundation University Islamabad|Islamabad|R
+Shifa Tameer-e-Millat University|Islamabad|R
+Shaheed Zulfiqar Ali Bhutto Medical University|Islamabad|U
+National University of Technology|Islamabad|U
+Pakistan Institute of Development Economics|Islamabad|U
+National Skills University|Islamabad|U
+Forman Christian College University|Lahore|R
+University of Central Punjab|Lahore|R
+King Edward Medical University|Lahore|U
+National College of Arts|Lahore|U
+University of Veterinary and Animal Sciences|Lahore|U
+Kinnaird College for Women University|Lahore|U
+Lahore College for Women University|Lahore|U
+Fatima Jinnah Medical University|Lahore|U
+University of Health Sciences|Lahore|U
+University of Education|Lahore|U
+Information Technology University of the Punjab|Lahore|U
+Pakistan Institute of Fashion and Design|Lahore|U
+University of Home Economics Lahore|Lahore|U
+Beaconhouse National University|Lahore|R
+Superior University|Lahore|R
+Minhaj University Lahore|Lahore|R
+University of South Asia|Lahore|R
+Lahore School of Economics|Lahore|R
+Institute of Management Sciences, Lahore|Lahore|R
+National College of Business Administration and Economics|Lahore|R
+Lahore Garrison University|Lahore|R
+Lahore Leads University|Lahore|R
+Qarshi University|Lahore|R
+Hajvery University|Lahore|R
+Pir Mehr Ali Shah Arid Agriculture University|Rawalpindi|U
+Fatima Jinnah Women University|Rawalpindi|U
+Rawalpindi Medical University|Rawalpindi|U
+Rawalpindi Women University|Rawalpindi|U
+National University of Medical Sciences|Rawalpindi|U
+University of Agriculture, Faisalabad|Faisalabad|U
+Government College University, Faisalabad|Faisalabad|U
+Government College Women University, Faisalabad|Faisalabad|U
+National Textile University|Faisalabad|U
+Faisalabad Medical University|Faisalabad|U
+University of Faisalabad|Faisalabad|R
+Bahauddin Zakariya University|Multan|U
+NFC Institute of Engineering and Technology|Multan|U
+Women University Multan|Multan|U
+Muhammad Nawaz Sharif University of Agriculture|Multan|U
+Muhammad Nawaz Sharif University of Engineering and Technology|Multan|U
+Nishtar Medical University|Multan|U
+Emerson University Multan|Multan|U
+Multan University of Science and Technology|Multan|R
+GIFT University|Gujranwala|R
+University of Sialkot|Sialkot|R
+Government College Women University, Sialkot|Sialkot|U
+The Islamia University of Bahawalpur|Bahawalpur|U
+Government Sadiq College Women University|Bahawalpur|U
+Cholistan University of Veterinary and Animal Sciences|Bahawalpur|U
+University of Sargodha|Sargodha|U
+University of Gujrat|Gujrat|U
+University of Engineering and Technology, Taxila|Taxila|U
+HITEC University|Taxila|R
+University of Wah|Wah|R
+Namal University|Mianwali|R
+University of Mianwali|Mianwali|U
+Khawaja Fareed University of Engineering and Information Technology|Rahim Yar Khan|U
+University of Sahiwal|Sahiwal|U
+University of Okara|Okara|U
+University of Jhang|Jhang|U
+Ghazi University|Dera Ghazi Khan|U
+University of Narowal|Narowal|U
+University of Chakwal|Chakwal|U
+Baba Guru Nanak University|Nankana Sahib|U
+University of Layyah|Layyah|U
+Thal University|Bhakkar|U
+Kohsar University Murree|Murree|U
+University of Peshawar|Peshawar|U
+Islamia College University|Peshawar|U
+University of Engineering and Technology, Peshawar|Peshawar|U
+University of Agriculture, Peshawar|Peshawar|U
+Institute of Management Sciences, Peshawar|Peshawar|U
+Khyber Medical University|Peshawar|U
+Shaheed Benazir Bhutto Women University|Peshawar|U
+CECOS University of Information Technology and Emerging Sciences|Peshawar|R
+IQRA National University|Peshawar|R
+Sarhad University of Science and Information Technology|Peshawar|R
+City University of Science and Information Technology|Peshawar|R
+Abasyn University|Peshawar|R
+Qurtuba University|Peshawar|R
+Gandhara University|Peshawar|R
+Abbottabad University of Science and Technology|Abbottabad|U
+Ghulam Ishaq Khan Institute of Engineering Sciences and Technology|Swabi|R
+University of Swabi|Swabi|U
+Abdul Wali Khan University Mardan|Mardan|U
+University of Engineering and Technology, Mardan|Mardan|U
+Women University Mardan|Mardan|U
+Kohat University of Science and Technology|Kohat|U
+University of Science and Technology Bannu|Bannu|U
+University of Swat|Swat|U
+University of Malakand|Chakdara|U
+Hazara University|Mansehra|U
+University of Haripur|Haripur|U
+Pak-Austria Fachhochschule Institute of Applied Sciences and Technology|Haripur|U
+Bacha Khan University|Charsadda|U
+Gomal University|Dera Ismail Khan|U
+University of Chitral|Chitral|U
+University of Balochistan|Quetta|U
+Balochistan University of Information Technology, Engineering and Management Sciences|Quetta|U
+Sardar Bahadur Khan Women's University|Quetta|U
+Bolan University of Medical and Health Sciences|Quetta|U
+Balochistan University of Engineering and Technology|Khuzdar|U
+Lasbela University of Agriculture, Water and Marine Sciences|Lasbela|U
+University of Turbat|Turbat|U
+University of Gwadar|Gwadar|U
+University of Loralai|Loralai|U
+NED University of Engineering and Technology|Karachi|U
+Institute of Business Administration, Karachi|Karachi|U
+Dow University of Health Sciences|Karachi|U
+Sindh Madressatul Islam University|Karachi|U
+Dawood University of Engineering and Technology|Karachi|U
+Jinnah Sindh Medical University|Karachi|U
+Shaheed Zulfiqar Ali Bhutto University of Law|Karachi|U
+Aga Khan University|Karachi|R
+Habib University|Karachi|R
+Hamdard University|Karachi|R
+Iqra University|Karachi|R
+Institute of Business Management|Karachi|R
+Shaheed Zulfiqar Ali Bhutto Institute of Science and Technology (SZABIST)|Karachi|R
+Sir Syed University of Engineering and Technology|Karachi|R
+Karachi Institute of Economics and Technology|Karachi|R
+DHA Suffa University|Karachi|R
+Ziauddin University|Karachi|R
+Baqai Medical University|Karachi|R
+Indus Valley School of Art and Architecture|Karachi|R
+Muhammad Ali Jinnah University|Karachi|R
+Indus University|Karachi|R
+Jinnah University for Women|Karachi|R
+Greenwich University|Karachi|R
+University of Sindh|Jamshoro|U
+Mehran University of Engineering and Technology|Jamshoro|U
+Liaquat University of Medical and Health Sciences|Jamshoro|U
+Isra University|Hyderabad|R
+Government College University Hyderabad|Hyderabad|U
+Sukkur IBA University|Sukkur|U
+Shah Abdul Latif University|Khairpur|U
+Sindh Agriculture University|Tandojam|U
+Quaid-e-Awam University of Engineering, Science and Technology|Nawabshah|U
+Shaheed Mohtarma Benazir Bhutto Medical University|Larkana|U
+Mirpur University of Science and Technology|Mirpur|U
+University of Azad Jammu and Kashmir|Muzaffarabad|U
+University of Poonch|Rawalakot|U
+University of Kotli|Kotli|U
+Karakoram International University|Gilgit|U
+Baltistan University|Skardu|U

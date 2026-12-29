@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — PakUni Events</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E11D48',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E21E49',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#F7F9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#CC003C',
+        'dark-on-secondary-container': '#FFDCDC',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared Desktop Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-2 md:gap-6">
+        <a href="#home" class="flex items-center gap-2 shrink-0">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+          </div>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">PakUni Events</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="#home" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-lg">Home</a>
+          <a href="#events" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5" data-design-text-token="label-lg">Events</a>
+          <a href="#calendar" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5" data-design-text-token="label-lg">Calendar</a>
+          <a href="#saved" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5" data-design-text-token="label-lg">Saved</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5" data-design-text-token="label-lg">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:gap-3 min-w-0">
+          <a href="#login" class="px-3 md:px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Login</a>
+          <a href="#register" class="px-3 md:px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container" data-design-text-token="label-md">Register</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-light-primary text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <span class="inline-flex w-fit items-center px-3 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">Pakistan&#39;s Campus Event Hub</span>
+            <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">Discover &amp; Book University Events Across Pakistan</h1>
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
+              Explore tech olympiads, cultural nights, parliamentary debates, and career fairs across UMT, FAST-NUCES, LUMS, NUST, and 10+ top Pakistani campuses.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#events" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low" data-design-text-token="label-lg">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+                <span>Explore All Events</span>
+              </a>
+              <a href="#calendar" class="inline-flex items-center gap-2 px-5 py-3 rounded border border-light-on-primary-container/40 text-light-on-primary font-label text-label-lg hover:bg-light-primary-container" data-design-text-token="label-lg">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+                <span>View Calendar</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-on-primary-container/20 shadow-sm">
+              <img src="images/image_1.png" alt="Pakistani university students at an outdoor campus festival" class="w-full h-80 object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search Bar Strip -->
+      <section class="max-w-7xl mx-auto px-6 -mt-6 relative z-10">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 shadow-sm grid grid-cols-1 md:grid-cols-4 gap-3 items-center">
+          <div class="relative flex items-center md:col-span-2">
+            <span class="material-symbols-outlined absolute left-3 text-title-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search Softec, LUMS Olympiad, NUST..." class="w-full pl-10 pr-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+          </div>
+          <select class="px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+            <option>All Cities</option>
+            <option>Lahore</option>
+            <option>Islamabad</option>
+            <option>Karachi</option>
+            <option>Rawalpindi</option>
+          </select>
+          <button type="button" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">
+            <span data-design-text-token="label-lg">Search Events</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Upcoming Events -->
+      <section class="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-6">
+        <div class="flex items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Upcoming Campus Highlights</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Verified society events open for registration right now.</p>
+          </div>
+          <a href="#events" class="font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">View All Events</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="images/image_2.png" alt="FAST Softec hackathon" class="w-full h-48 object-cover">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Tech &amp; AI</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">14 Mar 2026</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">FAST Softec &#39;26</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">FAST-NUCES, Faisal Town, Lahore</p>
+              </div>
+            </div>
+            <footer class="px-5 py-3.5 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">PKR 1,200</span>
+              <a href="#buy" class="px-3.5 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Get Pass</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="images/image_3.png" alt="LUMS Cultural Night" class="w-full h-48 object-cover">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Cultural &amp; Arts</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">20 Mar 2026</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">LUMS Olympiad &amp; Qawwali</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">LUMS DHA Campus, Lahore</p>
+              </div>
+            </div>
+            <footer class="px-5 py-3.5 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">PKR 1,500</span>
+              <a href="#buy" class="px-3.5 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Get Pass</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="images/image_4.png" alt="NUST Model UN" class="w-full h-48 object-cover">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-variant text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Debates &amp; MUN</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">28 Mar 2026</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">NUST NIMUN &#39;26</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">NUST H-12 Campus, Islamabad</p>
+              </div>
+            </div>
+            <footer class="px-5 py-3.5 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-lg text-success" data-design-text-token="label-lg">Free Entry</span>
+              <a href="#buy" class="px-3.5 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Register</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="font-headline text-title-lg text-light-inverse-on-surface" data-design-text-token="title-lg">PakUni Events</span>
+          <p class="font-body text-body-sm text-light-outline-variant" data-design-text-token="body-sm">Pakistan&#39;s unified university event discovery, registration, and e-ticketing platform.</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Discover</span>
+          <a href="#events" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">All Events</a>
+          <a href="#calendar" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">Event Calendar</a>
+          <a href="#saved" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">Saved Events</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Platform</span>
+          <a href="#about" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">About Us</a>
+          <a href="#contact" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">Contact Us</a>
+          <a href="#privacy" class="font-body text-body-sm text-light-outline-variant hover:text-light-inverse-on-surface">Privacy Policy</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Support (PKT)</span>
+          <span class="font-body text-body-sm text-light-outline-variant">+92 42 111 300 200</span>
+          <span class="font-body text-body-sm text-light-outline-variant">support@pakuni-events.pk</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
