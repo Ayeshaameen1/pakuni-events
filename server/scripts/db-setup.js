@@ -37,6 +37,7 @@ function statements(sql) {
   await require('./migrate-events')(connection);
   console.log('OK Sprint 2 columns');
   await run('05_event_routines.sql');
+  await run('06_reviews.sql');
   await require('./seed')(connection);
   await connection.end();
   console.log('Database pakuni_events is ready.');

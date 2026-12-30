@@ -1,6 +1,7 @@
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { request, useApi } from './api.js';
 import { formatDateTime, formatPrice, label } from './format.js';
+import Reviews from './Reviews.jsx';
 import useSubmit from '../auth/useSubmit.js';
 import Notice from '../components/Notice.jsx';
 import { Badge, STATUS_TONE } from '../components/EventCard.jsx';
@@ -67,6 +68,7 @@ export default function EventView() {
           <Fact name="ORGANIZER">{event.organizer}</Fact>
           <Fact name="FORMAT">{label(event.event_type)}</Fact>
         </div>
+        <Reviews key={`${event.event_id}-${Boolean(registration)}`} eventId={event.event_id} />
       </div>
       <aside className="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-5">
         <div className="flex items-baseline justify-between">
