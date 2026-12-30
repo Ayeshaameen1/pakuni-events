@@ -67,3 +67,9 @@ The sign-in and sign-up side panels still name real events ("LUMS Olympiad '26",
 - `vw_events.status` has a fixed collation: `WHERE status = 'upcoming'` failed in Workbench-style connections
 - If SMTP fails, the code is printed in the terminal (not in production) and the request no longer hangs
 - New: `npm run check`, `docs/SPRINT1_GUIDE.md`, `docs/screens/`; stricter `.gitignore`
+
+# Sprint 2 (Dec 2026)
+- New: event management, registration editing and cancelling, reviews, profile editing, admin role and user list, dashboard
+- New tables/columns: `reviews`, `events.created_by`, `event_registrations.phone` and `.note`. Existing accounts and registrations are kept.
+- Demo people use `@demo.pakuni.invalid` addresses and have no password
+- Invented numbers and outdated real event names were removed from the About, Sign In, Sign Up and Register pages

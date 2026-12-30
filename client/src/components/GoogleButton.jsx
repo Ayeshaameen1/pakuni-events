@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { api } from '../auth/api.js';
 
 let script;
@@ -19,13 +19,14 @@ function loadGoogle() {
 // stays and explains what is missing. `run` and `info` come from useSubmit().
 export default function GoogleButton({ run, info, busy, text = 'signin_with', fallbackClass, children }) {
   const navigate = useNavigate();
+  const { state } = useLocation();
   const holder = useRef(null);
   const [problem, setProblem] = useState('Google sign-in is still loading. Please try again.');
   const [ready, setReady] = useState(false);
   const onCredential = useRef();
   onCredential.current = ({ credential }) => run(async () => {
     await api('google', { credential });
-    navigate('/profile');
+    navigate(state?.from || '/dashboard');
   });
 
   useEffect(() => {

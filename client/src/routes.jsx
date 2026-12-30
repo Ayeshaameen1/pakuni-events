@@ -23,6 +23,7 @@ import AdminUsers from './pages/AdminUsers.jsx';
 import ManageEvents from './pages/ManageEvents.jsx';
 import { EditEvent, NewEvent } from './pages/EventForm.jsx';
 import Attendees from './pages/Attendees.jsx';
+import Dashboard from './pages/Dashboard.jsx';
 import NotFound from './pages/NotFound.jsx';
 import RequireAuth from './auth/RequireAuth.jsx';
 
@@ -47,6 +48,7 @@ export const routes = [
   { path: '/manage-events/new', title: "Add Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><NewEvent /></RequireAuth> },
   { path: '/manage-events/:id', title: "Edit Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><EditEvent /></RequireAuth> },
   { path: '/manage-events/:id/attendees', title: "Attendees — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><Attendees /></RequireAuth> },
+  { path: '/dashboard', title: "Dashboard — PakUni Events", element: <RequireAuth><Dashboard /></RequireAuth> },
   { path: '/admin/users', title: "Users — PakUni Events", element: <RequireAuth roles={['admin']}><AdminUsers /></RequireAuth> },
   { path: '/sign-in', title: "Sign In — PakUni Events", element: <SignIn /> },
   { path: '/sign-up', title: "Sign Up — PakUni Events", element: <SignUp /> },

@@ -39,6 +39,7 @@ function statements(sql) {
   await run('05_event_routines.sql');
   await run('06_reviews.sql');
   await require('./seed')(connection);
+  await require('./seed-people')(connection);
   await connection.end();
   console.log('Database pakuni_events is ready.');
 })().catch((error) => {

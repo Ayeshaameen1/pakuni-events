@@ -69,7 +69,7 @@ export default function Register() {
         <section className="max-w-5xl w-full rounded-lg bg-light-primary text-light-on-primary p-8 lg:p-12 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-6 flex flex-col gap-4">
             <span className="inline-flex w-fit px-3 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-sm">
-              Join 45,000+ Students
+              Campus Events Across Pakistan
             </span>
             <h1 className="font-display text-display-lg text-light-on-primary text-balance">
               Register Individual Account!

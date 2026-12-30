@@ -1,6 +1,6 @@
 // Seeds universities, categories and DEMO events. Safe to re-run: no duplicates.
 // Demo event dates are relative to today; re-running refreshes them for demo events
-// that nobody has registered for, so the demo never looks stale.
+// that no real user has registered for, so the demo never looks stale.
 const fs = require('fs');
 const path = require('path');
 
@@ -104,7 +104,9 @@ module.exports = async function seed(db) {
           `/images/categories/${category.slug}.svg`, i % 17 === 2, (i * 37) % 500, 200 - i]);
       await db.query(
         `UPDATE events SET start_at = ?, end_at = ?, registration_deadline = ?
-         WHERE seed_key = ? AND is_demo AND NOT EXISTS (SELECT 1 FROM event_registrations r WHERE r.event_id = events.event_id)`,
+         WHERE seed_key = ? AND is_demo AND NOT EXISTS (
+             SELECT 1 FROM event_registrations r JOIN users u ON u.user_id = r.user_id
+             WHERE r.event_id = events.event_id AND u.email NOT LIKE '%@demo.pakuni.invalid')`,
         [start, end, deadline, `demo-${category.slug}-${k + 1}`]);
     }
     await db.commit();

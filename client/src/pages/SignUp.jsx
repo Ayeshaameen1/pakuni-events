@@ -45,44 +45,14 @@ export default function SignUp() {
           </header>
           <div className="flex flex-col gap-4 pt-4">
             <span className="inline-flex w-fit items-center px-2.5 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">
-              Spring 2026 Season Live
+              Create Your Account
             </span>
             <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
-              Join 40+ Campus Societies Across Pakistan
+              Join Campus Events Across Pakistan
             </h1>
             <p className="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
               Discover hackathons, cultural nights, and career expos at UMT, FAST-NUCES, LUMS, NUST, and 100+ Pakistani universities and campuses.
             </p>
-          </div>
-          <div className="flex flex-col gap-3">
-            <div className="p-4 rounded-md bg-light-primary-container/70 border border-light-on-primary-container/20 flex items-center justify-between gap-4">
-              <div className="flex flex-col gap-1">
-                <span className="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">
-                  FAST Softec '26
-                </span>
-                {' '}
-                <span className="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
-                  FAST-NUCES Lahore · 14 Mar 2026
-                </span>
-              </div>
-              <span className="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">
-                PKR 1,200
-              </span>
-            </div>
-            <div className="p-4 rounded-md bg-light-primary-container/70 border border-light-on-primary-container/20 flex items-center justify-between gap-4">
-              <div className="flex flex-col gap-1">
-                <span className="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">
-                  NUST EME TechFest
-                </span>
-                {' '}
-                <span className="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
-                  Rawalpindi · 22 Mar 2026
-                </span>
-              </div>
-              <span className="px-2.5 py-1 rounded-sm bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">
-                Free Entry
-              </span>
-            </div>
           </div>
         </div>
         <footer className="flex items-center justify-between pt-6 border-t border-light-on-primary-container/20 text-light-on-primary-container">

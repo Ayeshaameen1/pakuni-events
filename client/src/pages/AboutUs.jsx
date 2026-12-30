@@ -1,8 +1,10 @@
 // Converted from Stitch screen: about_us_desktop/code.html
 import { Link } from 'react-router-dom';
+import { useApi } from '../events/api.js';
 import HeaderAuth from '../components/HeaderAuth.jsx';
 
 export default function AboutUs() {
+  const { data: stats } = useApi('stats');
   return (
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
@@ -68,38 +70,38 @@ export default function AboutUs() {
           <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6">
             <div className="flex flex-col gap-1">
               <span className="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">
-                10+
+                {stats?.universities ?? '—'}
               </span>
               {' '}
               <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Partner Universities
+                Universities Listed
               </span>
             </div>
             <div className="flex flex-col gap-1">
               <span className="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">
-                180+
+                {stats?.events ?? '—'}
               </span>
               {' '}
               <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Active Student Societies
+                Events Listed
               </span>
             </div>
             <div className="flex flex-col gap-1">
               <span className="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">
-                45,000+
+                {stats?.users ?? '—'}
               </span>
               {' '}
               <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Verified Student Passes
+                Verified Accounts
               </span>
             </div>
             <div className="flex flex-col gap-1">
               <span className="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">
-                7 Cities
+                {stats?.registrations ?? '—'}
               </span>
               {' '}
               <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Lahore to Karachi
+                Event Registrations
               </span>
             </div>
           </div>

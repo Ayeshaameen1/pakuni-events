@@ -15,7 +15,7 @@ export default function Login() {
     run(async () => {
       try {
         await api('login', { email, password });
-        navigate('/profile');
+        navigate('/dashboard');
       } catch (error) {
         if (error.code !== 'EMAIL_NOT_VERIFIED') throw error;
         navigate('/verify-email', { state: { email: error.email } });
