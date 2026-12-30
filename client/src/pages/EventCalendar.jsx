@@ -1,5 +1,6 @@
 // Converted from Stitch screen: event_calendar_desktop/code.html
 import { Link } from 'react-router-dom';
+import HeaderAuth from '../components/HeaderAuth.jsx';
 import CalendarView from '../events/CalendarView.jsx';
 
 export default function EventCalendar() {
@@ -42,9 +43,7 @@ export default function EventCalendar() {
               Contact
             </Link>
           </nav>
-          <Link to="/profile" className="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
-            My Profile
-          </Link>
+          <HeaderAuth />
         </div>
       </header>
       <CalendarView />

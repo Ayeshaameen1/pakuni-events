@@ -19,6 +19,7 @@ import VerifyEmail from './pages/VerifyEmail.jsx';
 import ForgotPassword from './pages/ForgotPassword.jsx';
 import ErrorPage from './pages/ErrorPage.jsx';
 import Universities from './pages/Universities.jsx';
+import AdminUsers from './pages/AdminUsers.jsx';
 import NotFound from './pages/NotFound.jsx';
 import RequireAuth from './auth/RequireAuth.jsx';
 
@@ -29,8 +30,8 @@ export const routes = [
   { path: '/events/:id', title: "Event Details — PakUni Events", element: <EventDetails /> },
   { path: '/universities', title: "Universities — PakUni Events", element: <Universities /> },
   { path: '/calendar', title: "Event Calendar — PakUni Events", element: <EventCalendar /> },
-  { path: '/saved', title: "Saved Events — PakUni Events", element: <SavedEvents /> },
-  { path: '/history', title: "Event History — PakUni Events", element: <EventHistory /> },
+  { path: '/saved', title: "Saved Events — PakUni Events", element: <RequireAuth><SavedEvents /></RequireAuth> },
+  { path: '/history', title: "Event History — PakUni Events", element: <RequireAuth><EventHistory /></RequireAuth> },
   { path: '/buy-tickets', title: "Buy Tickets — PakUni Events", element: <BuyTickets /> },
   { path: '/payment', title: "Payment Proceed — PakUni Events", element: <PaymentProceed /> },
   { path: '/about', title: "About Us — PakUni Events", element: <AboutUs /> },
@@ -39,6 +40,7 @@ export const routes = [
   { path: '/login', title: "Login — PakUni Events", element: <Login /> },
   { path: '/register', title: "Register — PakUni Events", element: <Register /> },
   { path: '/profile', title: "My Profile — PakUni Events", element: <RequireAuth><MyProfile /></RequireAuth> },
+  { path: '/admin/users', title: "Users — PakUni Events", element: <RequireAuth roles={['admin']}><AdminUsers /></RequireAuth> },
   { path: '/sign-in', title: "Sign In — PakUni Events", element: <SignIn /> },
   { path: '/sign-up', title: "Sign Up — PakUni Events", element: <SignUp /> },
   { path: '/verify-email', title: "Verify Email — PakUni Events", element: <VerifyEmail /> },

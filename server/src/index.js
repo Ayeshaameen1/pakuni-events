@@ -21,6 +21,8 @@ app.get('/api/health', async (req, res) => {
 });
 app.use('/api/auth', require('./auth'));
 app.use('/api', require('./events'));
+app.use('/api', require('./profile'));
+app.use('/api', require('./admin'));
 app.use((error, req, res, next) => {
   console.error(error);
   res.status(error.status || 500).json({ message: error.status ? 'Invalid request.' : 'Server error. Check the server terminal.' });
