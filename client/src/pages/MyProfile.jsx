@@ -119,6 +119,7 @@ export default function MyProfile({ user, reloadUser }) {
             </div>
           </div>
           <div className="flex flex-col gap-2 pt-2">
+            {user.role !== 'student' && <Link to="/manage-events" className="w-full py-2.5 px-4 rounded bg-light-primary text-light-on-primary text-center font-label text-label-md hover:bg-light-primary-container">Manage Events</Link>}
             {user.role === 'admin' && <Link to="/admin/users" className="w-full py-2.5 px-4 rounded bg-light-primary text-light-on-primary text-center font-label text-label-md hover:bg-light-primary-container">Manage Users</Link>}
             <Link to="/history" className="w-full py-2.5 px-4 rounded bg-light-surface-container-low border border-light-outline-variant text-center font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
               View Event History

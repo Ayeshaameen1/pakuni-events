@@ -80,7 +80,9 @@ router.get('/events/:id', wrap(async (req, res) => {
   }
   const [[now]] = await query('SELECT UTC_TIMESTAMP() + INTERVAL 5 HOUR AS now');
   const closed = now.now > event.registration_deadline || event.status === 'completed';
-  res.json({ event, registration, saved, signedIn: Boolean(user), closed });
+  const canManage = Boolean(user) && (user.role === 'admin' || (user.role === 'organizer' && event.created_by === user.user_id));
+  delete event.created_by; // internal ID, not for the public
+  res.json({ event, registration, saved, signedIn: Boolean(user), closed, canManage });
 }));
 
 const REFUSALS = {

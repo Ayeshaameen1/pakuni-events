@@ -33,7 +33,10 @@ function statements(sql) {
   await run('01_schema.sql');
   await require('./migrate')(connection);
   console.log('OK migration');
-  for (const file of ['02_routines.sql', '03_seed.sql', '04_events.sql', '05_event_routines.sql']) await run(file);
+  for (const file of ['02_routines.sql', '03_seed.sql', '04_events.sql']) await run(file);
+  await require('./migrate-events')(connection);
+  console.log('OK Sprint 2 columns');
+  await run('05_event_routines.sql');
   await require('./seed')(connection);
   await connection.end();
   console.log('Database pakuni_events is ready.');

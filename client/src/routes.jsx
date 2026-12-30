@@ -20,6 +20,8 @@ import ForgotPassword from './pages/ForgotPassword.jsx';
 import ErrorPage from './pages/ErrorPage.jsx';
 import Universities from './pages/Universities.jsx';
 import AdminUsers from './pages/AdminUsers.jsx';
+import ManageEvents from './pages/ManageEvents.jsx';
+import { EditEvent, NewEvent } from './pages/EventForm.jsx';
 import NotFound from './pages/NotFound.jsx';
 import RequireAuth from './auth/RequireAuth.jsx';
 
@@ -40,6 +42,9 @@ export const routes = [
   { path: '/login', title: "Login — PakUni Events", element: <Login /> },
   { path: '/register', title: "Register — PakUni Events", element: <Register /> },
   { path: '/profile', title: "My Profile — PakUni Events", element: <RequireAuth><MyProfile /></RequireAuth> },
+  { path: '/manage-events', title: "Manage Events — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><ManageEvents /></RequireAuth> },
+  { path: '/manage-events/new', title: "Add Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><NewEvent /></RequireAuth> },
+  { path: '/manage-events/:id', title: "Edit Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><EditEvent /></RequireAuth> },
   { path: '/admin/users', title: "Users — PakUni Events", element: <RequireAuth roles={['admin']}><AdminUsers /></RequireAuth> },
   { path: '/sign-in', title: "Sign In — PakUni Events", element: <SignIn /> },
   { path: '/sign-up', title: "Sign Up — PakUni Events", element: <SignUp /> },

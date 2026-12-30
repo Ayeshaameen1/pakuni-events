@@ -26,7 +26,7 @@ export default function EventView() {
   // keep showing the page while it refreshes after an action
   if (!data || String(data.event.event_id) !== id) return <main className={wrap}>{loading && <Loading text="Loading event…" />}</main>;
 
-  const { event, registration, saved, signedIn, closed } = data;
+  const { event, registration, saved, signedIn, closed, canManage } = data;
   const needSignIn = () => navigate('/sign-in', { state: { from: pathname, message: 'Please sign in to continue.' } });
   const act = (path, method, message) => () => {
     if (!signedIn) return needSignIn();
@@ -87,6 +87,7 @@ export default function EventView() {
           className="w-full py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md">
           {saved ? 'Remove from Saved' : 'Save Event'}
         </button>
+        {canManage && <Link to={`/manage-events/${event.event_id}`} className="text-center font-label text-label-md text-light-primary hover:underline">Edit this event</Link>}
         {registration && <p className="font-body text-body-sm">Your registration code: <span className="font-mono text-mono-md">{registration.registration_code}</span></p>}
         <Notice notice={notice} />
         {Number(event.price) > 0 && <p className="font-body text-body-sm text-light-on-surface-variant">No online payment is taken. This records your registration only.</p>}
