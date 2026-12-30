@@ -14,3 +14,8 @@ SELECT category, COUNT(*) FROM vw_events GROUP BY category;
 SELECT u.email, v.title, r.registration_code FROM event_registrations r
   JOIN users u USING (user_id) JOIN vw_events v ON v.event_id = r.event_id;
 EXPLAIN SELECT * FROM events WHERE category_id = 1 ORDER BY start_at;
+-- Sprint 2
+SELECT role, COUNT(*) FROM users GROUP BY role;
+SELECT v.title, ROUND(AVG(r.rating), 1) AS average, COUNT(*) AS reviews
+FROM reviews r JOIN vw_events v ON v.event_id = r.event_id GROUP BY v.event_id, v.title ORDER BY average DESC LIMIT 10;
+SHOW CREATE TABLE reviews;

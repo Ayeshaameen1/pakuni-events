@@ -67,6 +67,26 @@ To test with Gmail, set `ALLOWED_EMAIL_SUFFIX=` (empty) and restart.
 
 For real emails, fill the SMTP_ lines in `server\.env` (with Gmail: smtp.gmail.com, port 587, an App Password).
 
+## Sprint 2: core features
+Guide, roles and demo order: [docs/SPRINT2_GUIDE.md](docs/SPRINT2_GUIDE.md)
+
+1. **Events** - organizers add, view, edit and delete their own events
+2. **Registrations** - users register, view, edit and cancel; organizers see attendees
+3. **Reviews** - registered users rate and review an event after it starts
+
+Also: profile editing, three roles, admin user list, dashboard, search and filters.
+First admin: `npm run make-admin -- your@email.com`
+
+### Who did what
+| Member | Student ID | Feature | Branch |
+|---|---|---|---|
+| Ayesha Ameen | F2023266069 | Profile, roles, admin | `feature/profile-roles` |
+| Ayesha Ameen | F2023266069 | Core feature 1: Events | `feature/manage-events` |
+| Ayesha Ameen | F2023266069 | Core feature 2: Registrations | `feature/registrations` |
+| Ayesha Ameen | F2023266069 | Core feature 3: Reviews | `feature/reviews` |
+| Ayesha Ameen | F2023266069 | Dashboard, demo data, docs | `feature/dashboard` |
+| Solia | - | Core feature 4: Contact Messages (in progress) | `feature/contact-messages` |
+
 ## Problems
 | Message | Fix |
 |---|---|
@@ -99,9 +119,12 @@ Health check: http://localhost:5173/api/health
 
 | Method | URL (/api/...) |
 |---|---|
-| GET  | meta, events, events/:id, my/saved, my/registrations |
-| POST | events/:id/register, events/:id/save |
-| DELETE | events/:id/save |
+| GET  | meta, stats, events, events/:id, events/:id/reviews, my/saved, my/registrations, dashboard |
+| POST | events/:id/register, events/:id/save, events/:id/reviews, manage/events |
+| PUT | profile, registrations/:id, reviews/:id, manage/events/:id, admin/users/:id/role |
+| DELETE | events/:id/save, registrations/:id, reviews/:id, manage/events/:id |
+| GET (organizer, admin) | manage/events, manage/events/:id, manage/events/:id/registrations |
+| GET (admin) | admin/users |
 
 ## Database points for your viva
 - Normalised tables: universities, departments, users, otp_codes, auth_audit (foreign keys, CHECK, indexes)
@@ -114,4 +137,4 @@ Health check: http://localhost:5173/api/health
 - Run `database/demo_queries.sql` in Workbench
 
 ## Not done yet
-- Online payment, tickets, contact form and profile editing are still the static design
+- Online payment, tickets and the contact form are still the static design

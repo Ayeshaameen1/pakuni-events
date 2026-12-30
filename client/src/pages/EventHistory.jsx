@@ -48,7 +48,7 @@ export default function EventHistory() {
       </header>
       <HistoryList />
       <footer className="bg-light-inverse-surface text-light-inverse-on-surface py-6 px-6 text-center font-body text-body-sm">
-        PakUni Events · Powered by `vw_student_registration_history`
+        PakUni Events · Your event registrations
       </footer>
     </div>
   );

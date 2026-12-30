@@ -15,10 +15,13 @@ export default function HeaderAuth() {
   if (user === undefined) return <div className="h-9" />; // still checking: avoids a flash of the wrong buttons
   if (user) {
     return (
-      <Link to="/profile" className="flex items-center gap-2 min-w-0 px-3 py-1.5 rounded bg-light-surface-variant text-light-primary font-label text-label-md">
-        <span className="material-symbols-outlined text-title-lg" aria-hidden="true">account_circle</span>
-        <span className="truncate max-w-32">{user.fullName}</span>
-      </Link>
+      <div className="flex items-center gap-2 min-w-0">
+        <Link to="/dashboard" className="px-3 py-2 rounded font-label text-label-md text-light-primary hover:bg-light-surface-container-low">Dashboard</Link>
+        <Link to="/profile" className="flex items-center gap-2 min-w-0 px-3 py-1.5 rounded bg-light-surface-variant text-light-primary font-label text-label-md">
+          <span className="material-symbols-outlined text-title-lg" aria-hidden="true">account_circle</span>
+          <span className="truncate max-w-32 hidden sm:inline">{user.fullName}</span>
+        </Link>
+      </div>
     );
   }
   return (

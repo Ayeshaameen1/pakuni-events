@@ -19,7 +19,7 @@ export default function SignIn() {
     run(async () => {
       try {
         await api('login', { email, password });
-        navigate(state?.from || '/profile');
+        navigate(state?.from || '/dashboard');
       } catch (error) {
         if (error.code !== 'EMAIL_NOT_VERIFIED') throw error;
         navigate('/verify-email', { state: { email: error.email } });
@@ -56,23 +56,6 @@ export default function SignIn() {
             </h1>
             <p className="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
               Access your QR tickets, manage society registrations, and stay updated on upcoming fests across Lahore, Islamabad, and Karachi.
-            </p>
-          </div>
-          <div className="p-5 rounded-md bg-light-primary-container/70 border border-light-on-primary-container/20 flex flex-col gap-3">
-            <div className="flex items-center justify-between">
-              <span className="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">
-                FEATURED THIS WEEK
-              </span>
-              {' '}
-              <span className="px-2 py-0.5 rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">
-                LUMS Lahore
-              </span>
-            </div>
-            <p className="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">
-              LUMS Olympiad '26 — Early Bird Passes
-            </p>
-            <p className="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
-              20–23 Mar 2026 · 4 Days · PKR 1,500 per delegate
             </p>
           </div>
         </div>
