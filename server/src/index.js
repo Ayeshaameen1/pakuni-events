@@ -25,6 +25,7 @@ app.use('/api', require('./profile'));
 app.use('/api', require('./admin'));
 app.use('/api', require('./manage-events'));
 app.use('/api', require('./registrations'));
+app.use('/api', require('./reviews'));
 app.use((error, req, res, next) => {
   console.error(error);
   res.status(error.status || 500).json({ message: error.status ? 'Invalid request.' : 'Server error. Check the server terminal.' });
