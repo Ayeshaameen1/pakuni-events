@@ -46,6 +46,8 @@ export default function Dashboard({ user }) {
       action={(
         <div className="flex flex-wrap gap-2">
           {user.role !== 'student' && <Link to="/manage-events" className={plainButton}>Manage Events</Link>}
+          <Link to="/messages" className={plainButton}>My Messages</Link>
+          {user.role === 'admin' && <Link to="/admin/messages" className={plainButton}>All Messages</Link>}
           {user.role === 'admin' && <Link to="/admin/users" className={plainButton}>Manage Users</Link>}
         </div>
       )}>
