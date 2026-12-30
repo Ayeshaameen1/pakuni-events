@@ -122,12 +122,4 @@ router.get('/my/saved', signedIn, wrap(async (req, res) => {
   res.json({ events });
 }));
 
-router.get('/my/registrations', signedIn, wrap(async (req, res) => {
-  const [events] = await query(
-    `SELECT v.event_id, v.title, v.university, v.start_at, v.price, v.status, r.registration_code
-     FROM event_registrations r JOIN vw_events v ON v.event_id = r.event_id
-     WHERE r.user_id = ? ORDER BY v.start_at DESC`, [req.user.user_id]);
-  res.json({ events });
-}));
-
 module.exports = router;

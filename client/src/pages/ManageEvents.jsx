@@ -60,6 +60,7 @@ export default function ManageEvents({ user }) {
                     </p>
                   </div>
                   <div className="flex flex-wrap gap-2">
+                    <Link to={`/manage-events/${e.event_id}/attendees`} className={plainButton}>Attendees</Link>
                     <Link to={`/manage-events/${e.event_id}`} className={plainButton}>Edit</Link>
                     <button type="button" onClick={() => setDeleting(e)} className={dangerButton}>Delete</button>
                   </div>

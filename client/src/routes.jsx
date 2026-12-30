@@ -22,6 +22,7 @@ import Universities from './pages/Universities.jsx';
 import AdminUsers from './pages/AdminUsers.jsx';
 import ManageEvents from './pages/ManageEvents.jsx';
 import { EditEvent, NewEvent } from './pages/EventForm.jsx';
+import Attendees from './pages/Attendees.jsx';
 import NotFound from './pages/NotFound.jsx';
 import RequireAuth from './auth/RequireAuth.jsx';
 
@@ -33,7 +34,7 @@ export const routes = [
   { path: '/universities', title: "Universities — PakUni Events", element: <Universities /> },
   { path: '/calendar', title: "Event Calendar — PakUni Events", element: <EventCalendar /> },
   { path: '/saved', title: "Saved Events — PakUni Events", element: <RequireAuth><SavedEvents /></RequireAuth> },
-  { path: '/history', title: "Event History — PakUni Events", element: <RequireAuth><EventHistory /></RequireAuth> },
+  { path: '/history', title: "My Registrations — PakUni Events", element: <RequireAuth><EventHistory /></RequireAuth> },
   { path: '/buy-tickets', title: "Buy Tickets — PakUni Events", element: <BuyTickets /> },
   { path: '/payment', title: "Payment Proceed — PakUni Events", element: <PaymentProceed /> },
   { path: '/about', title: "About Us — PakUni Events", element: <AboutUs /> },
@@ -45,6 +46,7 @@ export const routes = [
   { path: '/manage-events', title: "Manage Events — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><ManageEvents /></RequireAuth> },
   { path: '/manage-events/new', title: "Add Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><NewEvent /></RequireAuth> },
   { path: '/manage-events/:id', title: "Edit Event — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><EditEvent /></RequireAuth> },
+  { path: '/manage-events/:id/attendees', title: "Attendees — PakUni Events", element: <RequireAuth roles={['organizer', 'admin']}><Attendees /></RequireAuth> },
   { path: '/admin/users', title: "Users — PakUni Events", element: <RequireAuth roles={['admin']}><AdminUsers /></RequireAuth> },
   { path: '/sign-in', title: "Sign In — PakUni Events", element: <SignIn /> },
   { path: '/sign-up', title: "Sign Up — PakUni Events", element: <SignUp /> },

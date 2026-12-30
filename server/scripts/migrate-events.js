@@ -13,4 +13,8 @@ module.exports = async function migrateEvents(db) {
     await db.query(`ALTER TABLE events ADD COLUMN created_by INT UNSIGNED NULL,
       ADD CONSTRAINT fk_event_creator FOREIGN KEY (created_by) REFERENCES users(user_id) ON DELETE SET NULL`);
   }
+  // details a user can edit after registering
+  if (await missing(db, 'event_registrations', 'note')) {
+    await db.query('ALTER TABLE event_registrations ADD COLUMN phone VARCHAR(20) NULL, ADD COLUMN note VARCHAR(300) NULL');
+  }
 };

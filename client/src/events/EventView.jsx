@@ -88,6 +88,7 @@ export default function EventView() {
           {saved ? 'Remove from Saved' : 'Save Event'}
         </button>
         {canManage && <Link to={`/manage-events/${event.event_id}`} className="text-center font-label text-label-md text-light-primary hover:underline">Edit this event</Link>}
+        {registration && <Link to="/history" className="text-center font-label text-label-md text-light-primary hover:underline">Edit or cancel my registration</Link>}
         {registration && <p className="font-body text-body-sm">Your registration code: <span className="font-mono text-mono-md">{registration.registration_code}</span></p>}
         <Notice notice={notice} />
         {Number(event.price) > 0 && <p className="font-body text-body-sm text-light-on-surface-variant">No online payment is taken. This records your registration only.</p>}
