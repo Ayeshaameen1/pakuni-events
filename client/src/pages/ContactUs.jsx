@@ -1,5 +1,6 @@
 // Converted from Stitch screen: contact_us_desktop/code.html
 import { Link } from 'react-router-dom';
+import ContactBox from '../components/ContactBox.jsx';
 import HeaderAuth from '../components/HeaderAuth.jsx';
 
 export default function ContactUs() {
@@ -62,70 +63,7 @@ export default function ContactUs() {
             <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">
               Send Us a Message
             </h2>
-            <form className="flex flex-col gap-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="flex flex-col gap-1.5">
-                  <label htmlFor="contact-name" className="font-label text-label-md text-light-on-surface">
-                    Full Name
-                  </label>
-                  {' '}
-                  <input id="contact-name" type="text" placeholder="Hamza Tariq" className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-                </div>
-                <div className="flex flex-col gap-1.5">
-                  <label htmlFor="contact-email" className="font-label text-label-md text-light-on-surface">
-                    University Email
-                  </label>
-                  {' '}
-                  <input id="contact-email" type="email" placeholder="hamza@umt.edu.pk" className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-                </div>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="flex flex-col gap-1.5">
-                  <label htmlFor="contact-phone" className="font-label text-label-md text-light-on-surface">
-                    Phone Number
-                  </label>
-                  {' '}
-                  <input id="contact-phone" type="tel" placeholder="+92 300 4123456" className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-                </div>
-                <div className="flex flex-col gap-1.5">
-                  <label htmlFor="contact-uni" className="font-label text-label-md text-light-on-surface">
-                    University
-                  </label>
-                  {' '}
-                  <select id="contact-uni" className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
-                    <option>
-                      UMT Lahore
-                    </option>
-                    <option>
-                      FAST-NUCES
-                    </option>
-                    <option>
-                      LUMS
-                    </option>
-                    <option>
-                      NUST Islamabad
-                    </option>
-                    <option>
-                      COMSATS
-                    </option>
-                    <option>
-                      UET Lahore
-                    </option>
-                  </select>
-                </div>
-              </div>
-              <div className="flex flex-col gap-1.5">
-                <label htmlFor="contact-msg" className="font-label text-label-md text-light-on-surface">
-                  Message
-                </label>
-                <textarea id="contact-msg" rows={4} placeholder="Tell us about your society event or inquiry..." className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-              </div>
-              <div className="flex items-center justify-end">
-                <button type="button" className="px-6 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">
-                  Send Message
-                </button>
-              </div>
-            </form>
+            <ContactBox />
           </section>
           <aside className="lg:col-span-5 flex flex-col gap-4">
             <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4 shadow-sm">

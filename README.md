@@ -73,6 +73,7 @@ Guide, roles and demo order: [docs/SPRINT2_GUIDE.md](docs/SPRINT2_GUIDE.md)
 1. **Events** - organizers add, view, edit and delete their own events
 2. **Registrations** - users register, view, edit and cancel; organizers see attendees
 3. **Reviews** - registered users rate and review an event after it starts
+4. **Contact messages** - users send, view, edit and delete messages; admins read all and reply
 
 Also: profile editing, three roles, admin user list, dashboard, search and filters.
 First admin: `npm run make-admin -- your@email.com`
@@ -85,7 +86,7 @@ First admin: `npm run make-admin -- your@email.com`
 | Ayesha Ameen | F2023266069 | Core feature 2: Registrations | `feature/registrations` |
 | Ayesha Ameen | F2023266069 | Core feature 3: Reviews | `feature/reviews` |
 | Ayesha Ameen | F2023266069 | Dashboard, demo data, docs | `feature/dashboard` |
-| Solia | - | Core feature 4: Contact Messages (in progress) | `feature/contact-messages` |
+| Saleha | - | Core feature 4: Contact Messages | `feature/contact-messages` |
 
 ## Problems
 | Message | Fix |
@@ -119,10 +120,10 @@ Health check: http://localhost:5173/api/health
 
 | Method | URL (/api/...) |
 |---|---|
-| GET  | meta, stats, events, events/:id, events/:id/reviews, my/saved, my/registrations, dashboard |
-| POST | events/:id/register, events/:id/save, events/:id/reviews, manage/events |
-| PUT | profile, registrations/:id, reviews/:id, manage/events/:id, admin/users/:id/role |
-| DELETE | events/:id/save, registrations/:id, reviews/:id, manage/events/:id |
+| GET  | meta, stats, events, events/:id, events/:id/reviews, my/saved, my/registrations, dashboard, messages |
+| POST | events/:id/register, events/:id/save, events/:id/reviews, manage/events, messages |
+| PUT | profile, registrations/:id, reviews/:id, manage/events/:id, admin/users/:id/role, messages/:id, messages/:id/reply |
+| DELETE | events/:id/save, registrations/:id, reviews/:id, manage/events/:id, messages/:id |
 | GET (organizer, admin) | manage/events, manage/events/:id, manage/events/:id/registrations |
 | GET (admin) | admin/users |
 
@@ -137,4 +138,4 @@ Health check: http://localhost:5173/api/health
 - Run `database/demo_queries.sql` in Workbench
 
 ## Not done yet
-- Online payment, tickets and the contact form are still the static design
+- Online payment and tickets are still the static design
