@@ -38,8 +38,10 @@ function statements(sql) {
   console.log('OK Sprint 2 columns');
   await run('05_event_routines.sql');
   await run('06_reviews.sql');
+  await run('07_contact_messages.sql');
   await require('./seed')(connection);
   await require('./seed-people')(connection);
+  await require('./seed-messages')(connection);
   await connection.end();
   console.log('Database pakuni_events is ready.');
 })().catch((error) => {
