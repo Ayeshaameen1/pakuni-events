@@ -4,7 +4,7 @@ USE pakuni_events;
 -- status has a fixed collation, so WHERE status = 'upcoming' works from Workbench and from Node
 CREATE OR REPLACE VIEW vw_events AS
 SELECT e.event_id, e.title, e.description, e.venue, e.start_at, e.end_at, e.registration_deadline,
-       e.capacity, e.price, e.event_type, e.image_url, e.is_featured, e.is_demo, e.view_count, e.created_at,
+       e.capacity, e.price, e.event_type, e.image_url, e.is_featured, e.is_demo, e.view_count, e.created_at, e.created_by,
        u.university_id, u.name AS university, u.city,
        c.category_id, c.name AS category, c.slug AS category_slug,
        o.name AS organizer,
