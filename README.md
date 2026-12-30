@@ -86,7 +86,9 @@ First admin: `npm run make-admin -- your@email.com`
 | Ayesha Ameen | F2023266069 | Core feature 2: Registrations | `feature/registrations` |
 | Ayesha Ameen | F2023266069 | Core feature 3: Reviews | `feature/reviews` |
 | Ayesha Ameen | F2023266069 | Dashboard, demo data, docs | `feature/dashboard` |
-| Saleha | - | Core feature 4: Contact Messages | `feature/contact-messages` |
+
+| Saleha Bashir | F2023266015 | Core feature 4: Contact Messages | `feature/contact-messages` |
+
 
 ## Problems
 | Message | Fix |
