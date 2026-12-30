@@ -4,6 +4,7 @@
   "scripts": {
     "setup": "npm install && npm install --prefix client && npm install --prefix server",
     "db:setup": "npm run db:setup --prefix server",
+    "make-admin": "node server/scripts/make-admin.js",
     "check": "npm run check --prefix server",
     "dev": "concurrently -n web,api \"npm run dev --prefix client\" \"npm run dev --prefix server\""
   },

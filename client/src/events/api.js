@@ -1,15 +1,17 @@
 import { useEffect, useState } from 'react';
 
-export async function request(path, method = 'GET') {
+export async function request(path, method = 'GET', body) {
   let response;
   try {
-    response = await fetch(`/api/${path}`, { method });
+    response = await fetch(`/api/${path}`, body === undefined ? { method } : {
+      method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+    });
   } catch {
     throw new Error('Cannot reach the server.');
   }
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
-    throw Object.assign(new Error(data.message || 'Cannot reach the server. Is the backend running?'), { status: response.status });
+    throw Object.assign(new Error(data.message || 'Cannot reach the server. Is the backend running?'), { status: response.status, errors: data.errors });
   }
   return data;
 }

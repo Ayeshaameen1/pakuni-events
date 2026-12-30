@@ -1,5 +1,6 @@
 // Converted from Stitch screen: individual_event_details_desktop/code.html
 import { Link } from 'react-router-dom';
+import HeaderAuth from '../components/HeaderAuth.jsx';
 import EventView from '../events/EventView.jsx';
 
 export default function EventDetails() {
@@ -34,9 +35,7 @@ export default function EventDetails() {
               Saved
             </Link>
           </nav>
-          <Link to="/profile" className="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
-            My Profile
-          </Link>
+          <HeaderAuth />
         </div>
       </header>
       <EventView />

@@ -1,28 +1,10 @@
 const crypto = require('crypto');
 const express = require('express');
-const rateLimit = require('express-rate-limit');
 const pool = require('./db');
 const { sessionUser } = require('./auth');
+const { fail, id, like, one, query, signedIn, wrap, writeLimit } = require('./http');
 
 const router = express.Router();
-const fail = (res, status, message) => res.status(status).json({ message });
-const wrap = (handler) => (req, res, next) => handler(req, res, next).catch(next);
-const id = (value) => (/^[1-9]\d{0,8}$/.test(value) ? Number(value) : null);
-const one = (value) => (typeof value === 'string' ? value.trim() : '');
-
-// DATETIMEs are Pakistan time; send them as plain strings so no timezone shifting happens
-const query = (sql, values) => pool.query({ sql, dateStrings: true }, values);
-
-const signedIn = wrap(async (req, res, next) => {
-  req.user = await sessionUser(req);
-  if (!req.user) return fail(res, 401, 'Please sign in first.');
-  next();
-});
-
-const writeLimit = rateLimit({
-  windowMs: 15 * 60 * 1000, limit: 100, message: { message: 'Too many requests. Please wait a few minutes.' },
-});
-
 const CARD = `event_id, title, university_id, university, city, category, category_slug, venue, start_at, end_at,
   price, event_type, image_url, is_featured, is_demo, capacity, seats_left, status`;
 
@@ -51,8 +33,8 @@ router.get('/events', wrap(async (req, res) => {
 
   const search = one(q.q).slice(0, 100);
   if (search) {
-    const like = `%${search.replace(/[\\%_]/g, '\\$&')}%`;
-    add('(title LIKE ? OR description LIKE ? OR university LIKE ? OR city LIKE ? OR category LIKE ?)', like, like, like, like, like);
+    const word = like(search);
+    add('(title LIKE ? OR description LIKE ? OR university LIKE ? OR city LIKE ? OR category LIKE ?)', word, word, word, word, word);
   }
   if (id(q.university)) add('university_id = ?', id(q.university));
   if (one(q.city)) add('city = ?', one(q.city));

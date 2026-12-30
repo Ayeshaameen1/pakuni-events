@@ -1,14 +1,27 @@
 // Converted from Stitch screen: my_profile_desktop/code.html
 import { Link, useNavigate } from 'react-router-dom';
 import { api } from '../auth/api.js';
+import HeaderAuth from '../components/HeaderAuth.jsx';
 import useSubmit from '../auth/useSubmit.js';
 import Notice from '../components/Notice.jsx';
-import { useApi } from '../events/api.js';
-import { formatDate } from '../events/format.js';
+import { Loading } from '../components/States.jsx';
+import { request, useApi } from '../events/api.js';
+import { Field, formValues, primaryButton } from '../components/Form.jsx';
+import { formatDate, label } from '../events/format.js';
 
-export default function MyProfile({ user }) {
+export default function MyProfile({ user, reloadUser }) {
   const navigate = useNavigate();
-  const { notice, run, info } = useSubmit();
+  const { notice, errors, busy, run, info } = useSubmit();
+  const { data: meta } = useApi('meta');
+  const save = (event) => {
+    event.preventDefault();
+    const values = formValues(event.currentTarget);
+    run(async () => {
+      const { message } = await request('profile', 'PUT', values);
+      await reloadUser();
+      info(message);
+    });
+  };
   const { data: mine } = useApi('my/registrations');
   const upcoming = mine?.events.filter((e) => e.status !== 'completed').reverse().slice(0, 4) || [];
   const signOut = () => run(async () => {
@@ -55,13 +68,7 @@ export default function MyProfile({ user }) {
               Contact
             </Link>
           </nav>
-          <div className="flex items-center gap-3 shrink-0">
-            <Link to="/profile" className="flex items-center gap-2 px-3 py-1.5 rounded bg-light-surface-variant text-light-primary font-label text-label-md">
-              <span className="material-symbols-outlined text-title-lg" aria-hidden="true">account_circle</span>
-              {' '}
-              <span>{user.fullName}</span>
-            </Link>
-          </div>
+          <HeaderAuth key={user.fullName} />
         </div>
       </header>
       <main className="flex-1 max-w-7xl w-full mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -79,7 +86,7 @@ export default function MyProfile({ user }) {
                 </span>
                 {' '}
                 <span>
-                  {user.role === 'organizer' ? 'Verified Organizer' : 'Verified Student'}
+                  {`Verified ${label(user.role)}`}
                 </span>
               </span>
             </div>
@@ -112,6 +119,7 @@ export default function MyProfile({ user }) {
             </div>
           </div>
           <div className="flex flex-col gap-2 pt-2">
+            {user.role === 'admin' && <Link to="/admin/users" className="w-full py-2.5 px-4 rounded bg-light-primary text-light-on-primary text-center font-label text-label-md hover:bg-light-primary-container">Manage Users</Link>}
             <Link to="/history" className="w-full py-2.5 px-4 rounded bg-light-surface-container-low border border-light-outline-variant text-center font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
               View Event History
             </Link>
@@ -129,44 +137,26 @@ export default function MyProfile({ user }) {
                 Email Verified
               </span>
             </div>
-            <form className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="flex flex-col gap-1.5">
-                <label htmlFor="prof-name" className="font-label text-label-md text-light-on-surface">
-                  Full Name
-                </label>
-                {' '}
-                <input id="prof-name" type="text" defaultValue={user.fullName} readOnly className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-              </div>
-              <div className="flex flex-col gap-1.5">
-                <label htmlFor="prof-email" className="font-label text-label-md text-light-on-surface">
-                  University Email
-                </label>
-                {' '}
-                <input id="prof-email" type="email" defaultValue={user.email} readOnly className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-              </div>
-              <div className="flex flex-col gap-1.5">
-                <label htmlFor="prof-uni" className="font-label text-label-md text-light-on-surface">
-                  University
-                </label>
-                {' '}
-                <select id="prof-uni" className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
-                  <option>{user.university || 'Not set'}</option>
-                </select>
-              </div>
-              <div className="flex flex-col gap-1.5">
-                <label htmlFor="prof-phone" className="font-label text-label-md text-light-on-surface">
-                  Phone Number
-                </label>
-                {' '}
-                <input id="prof-phone" type="tel" defaultValue={user.phone || ''} readOnly className="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface" />
-              </div>
-              <div className="sm:col-span-2 flex justify-end pt-2">
-                <div className="sm:col-span-2"><Notice notice={notice} /></div>
-                <button onClick={() => info('Profile editing comes in a later sprint.')} type="button" className="px-6 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">
-                  Save Changes
-                </button>
-              </div>
-            </form>
+            {!meta ? <Loading /> : (
+              <form onSubmit={save} noValidate className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <Field name="fullName" title="Full Name" defaultValue={user.fullName} error={errors.fullName} required />
+                <Field name="email" title="Email (cannot be changed)" defaultValue={user.email} disabled />
+                <Field as="select" name="university" title="University" defaultValue={user.university || ''} error={errors.university}>
+                  <option value="">Not set</option>
+                  {meta.universities.map((u) => <option key={u.university_id} value={u.name}>{u.name}</option>)}
+                </Field>
+                <Field as="select" name="department" title="Department" defaultValue={user.department || ''} error={errors.department}>
+                  <option value="">Not set</option>
+                  {meta.departments.map((d) => <option key={d}>{d}</option>)}
+                </Field>
+                <Field name="studentId" title="Student ID" defaultValue={user.studentId || ''} error={errors.studentId} placeholder="F2023266041" />
+                <Field name="phone" type="tel" title="Phone Number" defaultValue={user.phone || ''} error={errors.phone} placeholder="+92 300 1234567" />
+                <div className="sm:col-span-2 flex flex-col gap-3">
+                  <Notice notice={notice} />
+                  <button type="submit" disabled={busy} className={`${primaryButton} self-end`}>{busy ? 'Saving…' : 'Save Changes'}</button>
+                </div>
+              </form>
+            )}
           </div>
           <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-4">
             <div className="flex items-center justify-between">
